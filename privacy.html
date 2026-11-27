@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ClipVault privacy notice</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 5.5h8.25A2.75 2.75 0 0 1 20 8.25v10A2.75 2.75 0 0 1 17.25 21H9a2.75 2.75 0 0 1-2.75-2.75v-10A2.75 2.75 0 0 1 9 5.5Z" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 5.5V4.75A1.75 1.75 0 0 0 13.75 3h-7A2.75 2.75 0 0 0 4 5.75V15a2 2 0 0 0 2 2h.25M10 11h6M10 14.5h6M10 18h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+          <span>ClipVault</span>
+        </div>
+        <p>Your clipboard history stays on your device.</p>
+      </div>
+    </header>
+    <main class="page">
+      <div class="page-heading">
+        <span class="eyebrow">PRIVACY NOTICE</span>
+        <h1>Your data. Your device.</h1>
+        <p>Effective November 26, 2026</p>
+      </div>
+
+      <section class="privacy-card policy-card">
+        <h2>Information ClipVault handles</h2>
+        <p>When automatic capture is enabled, ClipVault saves plain text exposed by copy events on HTTP and HTTPS webpages where you have granted the extension access. For each clip it stores the text, the source website's hostname, the time it was copied, and whether you marked it as a favorite. Text you enter through Add is stored with a “Manually added” source label.</p>
+        <p>Clipboard text can contain personal or sensitive information. ClipVault handles it only to provide clipboard history and related features you choose to use.</p>
+      </section>
+
+      <section class="privacy-card policy-card">
+        <h2>Where it is stored and how long it remains</h2>
+        <p>Clips are stored in Chrome's local extension storage on your device. They are not sent to ClipVault, the developer, or any remote server, and are not synchronized to a cloud service. Storage access is restricted to trusted extension contexts; webpage content scripts cannot directly read the saved history.</p>
+        <p>ClipVault keeps up to 500 items and removes the oldest items when needed. You can delete individual items or clear all history in the extension. Removing ClipVault removes its extension data through Chrome.</p>
+      </section>
+
+      <section class="privacy-card policy-card">
+        <h2>Clipboard access and permissions</h2>
+        <ul>
+          <li>ClipVault listens for copy events on supported webpages; it does not continuously read or poll the system clipboard.</li>
+          <li>Desktop applications such as Word and Excel are not monitored. Browser-internal pages and the Chrome Web Store are not supported.</li>
+          <li>ClipVault writes text to your clipboard only when you choose a saved clip's Copy button.</li>
+          <li>Webpage access is used to detect copy events. The storage permission keeps your history on-device; clipboardWrite supports the explicit Copy action.</li>
+          <li>Use the capture switch to pause or resume automatic saving at any time.</li>
+        </ul>
+      </section>
+
+      <section class="privacy-card policy-card">
+        <h2>Sharing, analytics, and contact</h2>
+        <p>ClipVault has no accounts, analytics, advertising, tracking, or external services. It does not sell or share clipboard data. The extension contains no network requests for clipboard content.</p>
+        <p>For questions about this notice, contact the developer through the support contact shown on the ClipVault Chrome Web Store listing.</p>
+      </section>
+
+      <footer>ClipVault <span>·</span> Private clipboard history</footer>
+    </main>
+  </body>
+</html>
